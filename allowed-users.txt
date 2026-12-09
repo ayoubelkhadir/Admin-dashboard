@@ -5,8 +5,8 @@
       "allowed": false
     },
     {
-      "email": "ayoubelkhadirpro@gmail.com",
-      "allowed": false
+      "email": "ismailtazi530@gmail.com",
+      "allowed": true
     }
   ]
 }
