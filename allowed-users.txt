@@ -2,7 +2,7 @@
   "users": [
     {
       "email": "ayoubelkhadirdev@gmail.com",
-      "allowed": true
+      "allowed": false
     },
     {
       "email": "ayoubelkhadirpro@gmail.com",
