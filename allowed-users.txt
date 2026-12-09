@@ -7,6 +7,9 @@
     {
       "email": "ismailtazi530@gmail.com",
       "allowed": true
-    }
+    }, {
+      "email": "omvusaif833@gmail.com",
+      "allowed": true
+    },
   ]
 }
