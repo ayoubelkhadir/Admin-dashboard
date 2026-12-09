@@ -2,10 +2,10 @@
   "users": [
     {
       "email": "ayoubelkhadirdev@gmail.com",
-      "allowed": true
+      "allowed": false
     },
     {
-      "email": "user2@gmail.com",
+      "email": "ayoubelkhadirpro@gmail.com",
       "allowed": false
     }
   ]
