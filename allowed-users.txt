@@ -10,6 +10,6 @@
     }, {
       "email": "omvusaif833@gmail.com",
       "allowed": true
-    },
+    }
   ]
 }
