@@ -9,7 +9,7 @@
       "allowed": true
     },
     {
-      "email": "omvusaif833@gmail.com",
+      "email": "apodrogri2026123@gmail.com",
       "allowed": true
     }
   ]
