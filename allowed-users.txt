@@ -11,6 +11,10 @@
     {
       "email": "appdrogri2026123@gmail.com",
       "allowed": true
+    },
+    {
+      "email": "omvusaif833@gmail.com",
+      "allowed": true
     }
   ]
 }
